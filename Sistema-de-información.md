@@ -59,6 +59,5 @@ Las hoja de cálculo. En las que se ingresa información en bruto y se la organi
 Mas Información:
 [Sistemas Infromación](https://concepto.de/sistema-de-informacion/)
 [Sistemas Operativos](https://www.areatecnologia.com/sistemas-operativos.htm)
-[Sistemas Operativos]( https://concepto.de/sistema-operativo/)
-[Sistemas Operativos](https://rua.ua.es/dspace/bitstream/10045/54704/2/ci2_basico_2015-16_Sistemas_operativos.pdf)
+
 
