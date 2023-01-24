@@ -54,10 +54,3 @@ Algunos ejemplos de Si pueden ser:
 Los sistemas de control de calidad, en los que se pide una retroalimentación al cliente y se evalúan los resultados estadísticamente para elaborar resultados interpretables por la gerencia.
 Las bases de datos de una biblioteca. En donde está contenido el grueso volumen de documentos (libros, revistas, tesis, etc.) de la biblioteca, en función de ubicar y recuperar cada uno lo más rápida y precisamente posible.
 Las hoja de cálculo. En las que se ingresa información en bruto y se la organiza de manera cuantificable para obtener directrices de conducción financiera.
-
-
-Mas Información:
-[Sistemas Infromación](https://concepto.de/sistema-de-informacion/)
-[Sistemas Operativos](https://www.areatecnologia.com/sistemas-operativos.htm)
-
-
