@@ -12,7 +12,6 @@ Un sistema operativo consta de una interfaz gráfica, un entorno de escritorio o
 
 ***
 
-
 ## Versiones iniciales.
 
 Las primeras versiones de las computadoras no tenían sistema operativo. En la década de 1960, las computadoras usaban el procesamiento por lotes y fue durante estos años que comenzó el desarrollo de los sistemas de control. Aunque algunos proyectos conocidos comenzaron a aparecer en la década de 1980, comenzaron a volverse más flexibles y potentes en la década de 1990. Uno de los hitos importantes fue el lanzamiento de Windows 95.
@@ -62,10 +61,17 @@ Hay muchos tipos de sistemas operativos de computadora o escritorio, pero los m�
 
 > Mac OS es el sistema operativo Macintosh de Apple para computadoras personales y estaciones de trabajo. Una manzana es su logo.
 
-> Linux o GNU/Linux como sistema operativo se desarrolló para proporcionar una alternativa gratuita o muy económica para los usuarios de PC.linux es conocido por ser un sistema muy eficiente y rápido.
+> Linux o GNU/Linux como sistema operativo se desarrolló para proporcionar una alternativa gratuita o muy económica para los usuarios de PC. Linux es conocido por ser un sistema muy eficiente y rápido.
 
 
 ### Sistemas Operativos Móviles.
 
 Los sistemas operativos para móviles y tablets más utilizados son el Android y el iOS, pero puedes ver más en la imagen de más abajo.
+
+
+Mas Información:
+[Sistemas Infromación](https://concepto.de/sistema-de-informacion/)
+[Sistemas Operativos](https://www.areatecnologia.com/sistemas-operativos.htm)
+
+
 
