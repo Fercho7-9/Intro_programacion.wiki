@@ -68,7 +68,7 @@ Hay muchos tipos de sistemas operativos de computadora o escritorio, pero los m�
 
 Los sistemas operativos para móviles y tablets más utilizados son el Android y el iOS, pero puedes ver más en la imagen de más abajo.
 
-[Pagina](https://github.com/Fercho7-9/Intro_programacion/wiki/Sistema-de-Informaci%C3%B3n)
+Volver [Pagina 1](https://github.com/Fercho7-9/Intro_programacion/wiki/Sistema-de-Informaci%C3%B3n)
 
 Mas Información:
 [Sistemas Infromación](https://concepto.de/sistema-de-informacion/)
