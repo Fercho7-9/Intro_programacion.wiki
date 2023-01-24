@@ -65,9 +65,6 @@ Hay muchos tipos de sistemas operativos de computadora o escritorio, pero los m�
 > Linux o GNU/Linux como sistema operativo se desarrolló para proporcionar una alternativa gratuita o muy económica para los usuarios de PC.linux es conocido por ser un sistema muy eficiente y rápido.
 
 
-
-
-
 ### Sistemas Operativos Móviles.
 
 Los sistemas operativos para móviles y tablets más utilizados son el Android y el iOS, pero puedes ver más en la imagen de más abajo.
